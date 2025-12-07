@@ -1,0 +1,69 @@
+
+# --- Déclarations et Affectations ---
+
+ma_variable = 10
+autre_valeur = ma_variable + 5
+resultat_comparaison = autre_valeur > 10
+
+
+# --- Boucles acceptées (for/foreach) ---
+nombre = 2
+
+for nombre in range(5):
+  # Affiche le numéro du tour actuel
+  print("Le numéro actuel est : {nombre}")
+
+# Affiche un message une fois la boucle terminée
+print("Le comptage est terminé !")
+
+
+
+# --- Instructions à ignorer (if, while, elif, else) ---
+
+if ma_variable == 10:
+    print("Variable est dix")
+elif ma_variable > 5:
+    print("Variable est plus grande que cinq")
+else:
+    print("Variable est autre chose")
+
+# Votre analyseur devrait ignorer cette structure
+
+compteur = 0
+
+while compteur < 5:
+    print("Compteur: {compteur}")
+    compteur = compteur + 1
+# --- Appel de fonction intégrée ---
+
+print("Test terminé.")
+
+
+
+
+
+
+
+
+
+
+
+# Code Python syntaxiquement incorrect(Commentaire)
+
+# 1. Affectation incorrecte (opérateur manquant)
+
+#ma_variable 10
+ 
+# 2. Expression seule sans affectation ni appel de fonction (erreur selon vos règles actuelles)
+
+#5 + 3
+
+# 3. Boucle for mal formée (manque 'in')
+
+#for fruit :
+#print(fruit)
+
+
+
+
+
